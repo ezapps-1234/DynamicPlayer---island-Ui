@@ -1,0 +1,17 @@
+# Local toolchain (JDK + Android SDK, download separately)
+toolchain/
+
+# Build outputs
+build/
+*.apk
+*.apk.idsig
+*.aab
+*.dex
+*.class
+
+# Signing keys
+*.keystore
+*.jks
+
+# Misc
+.DS_Store
