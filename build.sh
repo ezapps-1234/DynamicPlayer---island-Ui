@@ -37,8 +37,7 @@ if [ ! -f debug.keystore ]; then
     -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
     -dname "CN=Android Debug,O=Android,C=US" >/dev/null 2>&1
 fi
-mkdir -p ~/workspace/your_files
 "$BT/apksigner" sign --ks debug.keystore --ks-pass pass:android \
-  --out ~/workspace/your_files/DynamicPlayer-v1.1.apk "$OUT/aligned.apk"
-"$BT/apksigner" verify ~/workspace/your_files/DynamicPlayer-v1.1.apk
-ls -la ~/workspace/your_files/DynamicPlayer-v1.1.apk
+  --out "$PWD/DynamicPlayer-v1.1.apk" "$OUT/aligned.apk"
+"$BT/apksigner" verify "$PWD/DynamicPlayer-v1.1.apk"
+ls -la "$PWD/DynamicPlayer-v1.1.apk"

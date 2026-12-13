@@ -46,7 +46,7 @@ In the app's settings screen you can adjust:
 ## Installation
 
 1. Download `DynamicPlayer-v1.1.apk` from the
-   [Releases](https://github.com/ezsite-1234/DynamicPlayer---island-Ui/releases)
+   [Releases](https://github.com/ezapps-1234/DynamicPlayer---island-Ui/releases)
    page and install it (you may need to allow installing from your browser).
 2. Open the app and grant the permissions below, in order:
    1. **Display over other apps** — so the island can float above other apps
@@ -85,7 +85,7 @@ then:
 
 ```sh
 ./build.sh
-# -> ~/workspace/your_files/DynamicPlayer-v1.1.apk (debug-signed)
+# -> ./DynamicPlayer-v1.1.apk (debug-signed)
 ```
 
 The script runs aapt2 → javac → d8 → zipalign → apksigner.
@@ -145,7 +145,7 @@ Spotifyを含むすべてのメディアアプリの再生を操作できます�
 
 ## インストール手順
 
-1. [Releases](https://github.com/ezsite-1234/DynamicPlayer---island-Ui/releases)
+1. [Releases](https://github.com/ezapps-1234/DynamicPlayer---island-Ui/releases)
    から `DynamicPlayer-v1.1.apk` をダウンロードしてインストール
 2. アプリを開き、順に許可する
    1. **他のアプリの上に表示**（島を浮かせるため）
