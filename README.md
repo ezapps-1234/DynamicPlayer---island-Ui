@@ -7,7 +7,10 @@ Spotify or any other media app.
 
 ![UI mockup](docs/ui-mockup-en.png)
 
-*Mockup: ① collapsed island ② expanded card (Liquid Glass style)
+![Island](docs/screenshot-island.png)
+![Expanded card](docs/screenshot-card.png)
+
+*Real screenshots from a motorola razr 60d. Mockup: ① collapsed island ② expanded card (Liquid Glass style)
 ③ expanded card (black) ④ idle state with "Open Spotify" button.
 Replace this with real screenshots later if you like.*
 
