@@ -157,3 +157,5 @@ Android 8.0（API 26）以上。Motorola razr 60d（Android 16）で開発・動
 ## ライセンス
 
 [MIT](LICENSE)
+
+Built with [Muse](https://muse.ai) — designed and tested by ezsite-1234.
