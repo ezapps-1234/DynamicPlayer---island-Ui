@@ -1,5 +1,7 @@
 # DynamicPlayer - island UI
 
+*This app does not currently support English. All image descriptions in the settings and main screens are in Japanese. We will add English language support in the future. We apologize for the inconvenience.
+
 A Dynamic Island-style floating music controller for Android.
 A small "island" stays at the top of your screen at all times — tap it and it
 expands into a music card where you can control whatever is playing, in
