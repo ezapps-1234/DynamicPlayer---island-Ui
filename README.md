@@ -91,6 +91,10 @@ then:
 The script runs aapt2 → javac → d8 → zipalign → apksigner.
 minSdk 26 / targetSdk 34, package `com.ezapps.dp`.
 
+## Credits
+
+Built with Muse AI — designed and tested by ezsite-1234.
+
 ## License
 
 [MIT](LICENSE)
@@ -160,6 +164,10 @@ Android 8.0（API 26）以上。Motorola razr 60d（Android 16）で開発・動
 - Spotify無料版では「前へ」が効かない場合があります（コマンドは送信しています）
 - Dynamic IslandはApple Inc.の商標です。本アプリはAppleとは無関係の
   独立したプロジェクトです。SpotifyはSpotify ABの商標です。
+
+## クレジット
+
+Muse AIで作成しました。設計と実機テストはezsite-1234によるものです。
 
 ## ライセンス
 
