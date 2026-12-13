@@ -1,1 +1,166 @@
-IyBEeW5hbWljUGxheWVyIC0gaXNsYW5kIFVJCgpBIER5bmFtaWMgSXNsYW5kLXN0eWxlIGZsb2F0aW5nIG11c2ljIGNvbnRyb2xsZXIgZm9yIEFuZHJvaWQuCkEgc21hbGwgImlzbGFuZCIgc3RheXMgYXQgdGhlIHRvcCBvZiB5b3VyIHNjcmVlbiBhdCBhbGwgdGltZXMg4oCUIHRhcCBpdCBhbmQgaXQKZXhwYW5kcyBpbnRvIGEgbXVzaWMgY2FyZCB3aGVyZSB5b3UgY2FuIGNvbnRyb2wgd2hhdGV2ZXIgaXMgcGxheWluZywgaW4KU3BvdGlmeSBvciBhbnkgb3RoZXIgbWVkaWEgYXBwLgoKIVtVSSBtb2NrdXBdKGRvY3MvdWktbW9ja3VwLWVuLnBuZykKCipNb2NrdXA6IOKRoCBjb2xsYXBzZWQgaXNsYW5kIOKRoSBleHBhbmRlZCBjYXJkIChMaXF1aWQgR2xhc3Mgc3R5bGUpCuKRoiBleHBhbmRlZCBjYXJkIChibGFjaykg4pGjIGlkbGUgc3RhdGUgd2l0aCAiT3BlbiBTcG90aWZ5IiBidXR0b24uClJlcGxhY2UgdGhpcyB3aXRoIHJlYWwgc2NyZWVuc2hvdHMgbGF0ZXIgaWYgeW91IGxpa2UuKgoKIyMgRmVhdHVyZXMKCi0gKipBbHdheXMtdmlzaWJsZSBpc2xhbmQqKiBhdCB0aGUgdG9wIG9mIHRoZSBzY3JlZW4sIGV2ZW4gd2hlbiBub3RoaW5nIGlzIHBsYXlpbmcKLSAqKlRhcCB0byBleHBhbmQqKiBpbnRvIGEgbXVzaWMgY2FyZCB3aXRoIGEgc21vb3RoLCBzcHJpbmd5IG1vcnBoIGFuaW1hdGlvbgogIChvciBpbnN0YW50IHBvcCwgaWYgeW91IHByZWZlcikKLSAqKldvcmtzIHdpdGggU3BvdGlmeSBhbmQgZXZlcnkgb3RoZXIgbWVkaWEgYXBwKiog4oCUIHBsYXliYWNrIGluZm8gY29tZXMgZnJvbQogIEFuZHJvaWQncyBNZWRpYVNlc3Npb24gQVBJLCBzbyBZb3VUdWJlLCBBcHBsZSBNdXNpYywgcG9kY2FzdCBhcHBzLCBldGMuCiAgYWxsIHdvcmsgdGhlIHNhbWUgd2F5Ci0gQWxidW0gYXJ0d29yaywgdHJhY2sgdGl0bGUgYW5kIGFydGlzdAotIFByZXZpb3VzIC8gcGxheS1wYXVzZSAvIG5leHQgYnV0dG9ucyAoc2VudCB0byB0aGUgcGxheWluZyBhcHAncyBNZWRpYVNlc3Npb24pCi0gU2VlayBiYXIgd2l0aCBlbGFwc2VkL3RvdGFsIHRpbWUgKGAxOjIxIC8gMzowMGApLCBkcmFnZ2FibGUgdG8gc2VlawotIFNtYWxsIG1lZGlhLXZvbHVtZSBzbGlkZXIKLSBUYXAgdGhlIGFydHdvcmsgdG8gb3BlbiB0aGUgYXBwIHRoYXQgaXMgcGxheWluZwotIFdoZW4gbm90aGluZyBpcyBwbGF5aW5nLCB0aGUgY2FyZCBzaG93cyBhbiAqKiJPcGVuIFNwb3RpZnkiKiogYnV0dG9uCi0gRGFyayBkZXNpZ24sIHdpdGggYSAqKkxpcXVpZCBHbGFzcy1zdHlsZSoqIHRyYW5zbHVjZW50IGNhcmQgb3IgYSBwbGFpbiBibGFjayBjYXJkCi0gVUkgbGFuZ3VhZ2UgZm9sbG93cyB5b3VyIGRldmljZSBsYW5ndWFnZSAoSmFwYW5lc2UgLyBFbmdsaXNoOyBvdGhlciBsYW5ndWFnZXMgdXNlIEVuZ2xpc2gpCi0gSGlkZGVuIGF1dG9tYXRpY2FsbHkgaW4gbGFuZHNjYXBlIGFuZCBvbiB0aGUgbG9jayBzY3JlZW4KLSBWZXJ5IGxpZ2h0IG9uIGJhdHRlcnk6IHRoZSBpc2xhbmQgaXMgYSBzdGF0aWMgZHJhd2luZywgYW5kIHRoZSBzZWVrIGJhciBvbmx5CiAgdXBkYXRlcyB3aGlsZSB0aGUgY2FyZCBpcyBleHBhbmRlZAoKIyMgQ3VzdG9taXphdGlvbgoKSW4gdGhlIGFwcCdzIHNldHRpbmdzIHNjcmVlbiB5b3UgY2FuIGFkanVzdDoKCi0gSXNsYW5kIGFwcGVhcmFuY2U6IGJsYWNrIC8gdHJhbnNwYXJlbnQKLSBFeHBhbmRlZCBjYXJkIHN0eWxlOiBMaXF1aWQgR2xhc3Mgc3R5bGUgLyBibGFjawotIElzbGFuZCBwb3NpdGlvbiAoaG9yaXpvbnRhbCAvIHZlcnRpY2FsIG9mZnNldCDigJQgaXQgY2FuIG92ZXJsYXAgdGhlIHN0YXR1cyBiYXIpCi0gSXNsYW5kIHNoYXBlIHdoZW4gYmxhY2sgKHdpZHRoIC8gaGVpZ2h0IC8gY29ybmVyIHJhZGl1cykKLSBFeHBhbmRlZCBjYXJkIHBvc2l0aW9uIChpbmRlcGVuZGVudCBob3Jpem9udGFsIC8gdmVydGljYWwgb2Zmc2V0LCBoYW5keSBmb3IKICBhdm9pZGluZyBhIHB1bmNoLWhvbGUgY2FtZXJhKQotIEFuaW1hdGlvbiBiZWhhdmlvcjogaW5zdGFudCBwb3AgLyBpUGhvbmUtc3R5bGUgYW5pbWF0ZWQgZXhwYW5zaW9uCgojIyBJbnN0YWxsYXRpb24KCjEuIERvd25sb2FkIGBEeW5hbWljUGxheWVyLXYxLjEuYXBrYCBmcm9tIHRoZQogICBbUmVsZWFzZXNdKGh0dHBzOi8vZ2l0aHViLmNvbS9lenNpdGUtMTIzNC9EeW5hbWljUGxheWVyLS0taXNsYW5kLVVpL3JlbGVhc2VzKQogICBwYWdlIGFuZCBpbnN0YWxsIGl0ICh5b3UgbWF5IG5lZWQgdG8gYWxsb3cgaW5zdGFsbGluZyBmcm9tIHlvdXIgYnJvd3NlcikuCjIuIE9wZW4gdGhlIGFwcCBhbmQgZ3JhbnQgdGhlIHBlcm1pc3Npb25zIGJlbG93LCBpbiBvcmRlcjoKICAgMS4gKipEaXNwbGF5IG92ZXIgb3RoZXIgYXBwcyoqIOKAlCBzbyB0aGUgaXNsYW5kIGNhbiBmbG9hdCBhYm92ZSBvdGhlciBhcHBzCiAgIDIuICoqTm90aWZpY2F0aW9uIGFjY2VzcyoqIOKAlCByZXF1aXJlZCBieSBBbmRyb2lkIHRvIHJlYWQgdGhlIGFjdGl2ZSBtZWRpYQogICAgICBzZXNzaW9uICh3aGF0J3MgcGxheWluZykuIER5bmFtaWNQbGF5ZXIgZG9lcyBub3QgcmVhZCB5b3VyIG5vdGlmaWNhdGlvbnMnCiAgICAgIGNvbnRlbnRzIGZvciBhbnkgb3RoZXIgcHVycG9zZS4KICAgMy4gKipBY2Nlc3NpYmlsaXR5IHNlcnZpY2UqKiAob3B0aW9uYWwsIHJlY29tbWVuZGVkKSDigJQgbGV0cyB0aGUgaXNsYW5kIHNpdAogICAgICAqaW5zaWRlKiB0aGUgc3RhdHVzIGJhciBhcmVhIGFuZCBzdGlsbCByZWNlaXZlIHRhcHMgdGhlcmUuIFRoZSBzZXJ2aWNlCiAgICAgIGlzIGRlY2xhcmVkIHdpdGggd2luZG93LWNvbnRlbnQgcmV0cmlldmFsIGRpc2FibGVkOiAqKml0IGRvZXMgbm90IHJlYWQKICAgICAgeW91ciBzY3JlZW4gY29udGVudCoqLiBJdCBvbmx5IHByb3ZpZGVzIGEgaGlnaGVyIG92ZXJsYXkgbGF5ZXIuCiAgICAgIC0gSWYgQW5kcm9pZCBibG9ja3MgaXQgYXMgYSAicmVzdHJpY3RlZCBzZXR0aW5nIiwgZ28gdG8KICAgICAgICBTZXR0aW5ncyDihpIgQXBwcyDihpIgRHluYW1pY1BsYXllciDihpIg4ouuIG1lbnUg4oaSICJBbGxvdyByZXN0cmljdGVkIHNldHRpbmdzIgogICAgICAgIGZpcnN0LCB0aGVuIGVuYWJsZSB0aGUgYWNjZXNzaWJpbGl0eSBzZXJ2aWNlLgozLiBUYXAgIlNob3cgaXNsYW5kIChzdGFydCBzZXJ2aWNlKSIuCgpSZXF1aXJlcyBBbmRyb2lkIDguMCAoQVBJIDI2KSBvciBsYXRlci4gRGV2ZWxvcGVkIGFuZCB0ZXN0ZWQgb24gYQpNb3Rvcm9sYSByYXpyIDYwZCAoQW5kcm9pZCAxNikuCgojIyBLbm93biBsaW1pdGF0aW9ucwoKLSBUaGUgTGlxdWlkIEdsYXNzIGxvb2sgaXMgYSB2aXN1YWwgaW1pdGF0aW9uICh0cmFuc2x1Y2VudCBncmFkaWVudCArIGdsb3NzCiAgaGlnaGxpZ2h0ICsgZ2xvd2luZyBlZGdlKS4gUmVhbCBiYWNrZ3JvdW5kIGJsdXIgb3ZlciBvdGhlciBhcHBzIGlzIG5vdAogIHBvc3NpYmxlIGR1ZSB0byBBbmRyb2lkIHJlc3RyaWN0aW9ucy4KLSBPbiBTcG90aWZ5J3MgZnJlZSBwbGFuLCB0aGUgInByZXZpb3VzIiBidXR0b24gbWF5IG5vdCB3b3JrIOKAlCB0aGF0J3MgYQogIFNwb3RpZnktc2lkZSByZXN0cmljdGlvbjsgdGhlIGNvbW1hbmQgaXMgc3RpbGwgc2VudC4KLSBObyBzdXBwb3J0IGZvciBmb2xkYWJsZSBjb3ZlciBkaXNwbGF5cy4KCiMjIEJ1aWxkaW5nIGZyb20gc291cmNlCgpQdXJlIEphdmEsIG5vIEdyYWRsZSwgbm8gQW5kcm9pZFguIFRoZSBVSSBpcyBkcmF3biB3aXRoIGEgY3VzdG9tIGBWaWV3YC4KCllvdSBuZWVkIEpESyAxNyBhbmQgdGhlIEFuZHJvaWQgU0RLIChwbGF0Zm9ybSAzNCAvIGJ1aWxkLXRvb2xzIDM0LjAuMCkKcGxhY2VkIHVuZGVyIGB0b29sY2hhaW4vYCBhcyBgdG9vbGNoYWluL2pkay0xNy4wLjIxLjErMmAgYW5kCmB0b29sY2hhaW4vc2RrYCAoYWRqdXN0IHRoZSBwYXRocyBhdCB0aGUgdG9wIG9mIGBidWlsZC5zaGAgaWYgeW91cnMgZGlmZmVyKSwKdGhlbjoKCmBgYHNoCi4vYnVpbGQuc2gKIyAtPiB+L3dvcmtzcGFjZS95b3VyX2ZpbGVzL0R5bmFtaWNQbGF5ZXItdjEuMS5hcGsgKGRlYnVnLXNpZ25lZCkKYGBgCgpUaGUgc2NyaXB0IHJ1bnMgYWFwdDIg4oaSIGphdmFjIOKGkiBkOCDihpIgemlwYWxpZ24g4oaSIGFwa3NpZ25lci4KbWluU2RrIDI2IC8gdGFyZ2V0U2RrIDM0LCBwYWNrYWdlIGBjb20uZXphcHBzLmRwYC4KCiMjIExpY2Vuc2UKCltNSVRdKExJQ0VOU0UpCgojIyBEaXNjbGFpbWVyCgpEeW5hbWljIElzbGFuZCBpcyBhIHRyYWRlbWFyayBvZiBBcHBsZSBJbmMuIFRoaXMgYXBwIGlzIGFuIGluZGVwZW5kZW50CnByb2plY3QgYW5kIGlzIG5vdCBhZmZpbGlhdGVkIHdpdGggb3IgZW5kb3JzZWQgYnkgQXBwbGUuClNwb3RpZnkgaXMgYSB0cmFkZW1hcmsgb2YgU3BvdGlmeSBBQjsgdGhpcyBhcHAgaXMgbm90IGFmZmlsaWF0ZWQgd2l0aCBTcG90aWZ5LgoiTGlxdWlkIEdsYXNzIiBpcyB1c2VkIGRlc2NyaXB0aXZlbHkgZm9yIHRoZSB2aXN1YWwgc3R5bGUgb25seS4KCi0tLQoKIyDml6XmnKzoqp4KCkFuZHJvaWTlkJHjgZHjga7jgIFEeW5hbWljIElzbGFuZOmiqOODleODreODvOODhuOCo+ODs+OCsOmfs+alveOCs+ODs+ODiOODreODvOODqeODvOOBp+OBmeOAggrnlLvpnaLkuIrpg6jjgavlsI/jgZXjgarjgIzls7bjgI3jgYzluLjmmYLooajnpLrjgZXjgozjgIHjgr/jg4Pjg5fjgZnjgovjgajpn7Pmpb3jgqvjg7zjg4njgavlsZXplovjgZfjgabjgIEKU3BvdGlmeeOCkuWQq+OCgOOBmeOBueOBpuOBruODoeODh+OCo+OCouOCouODl+ODquOBruWGjeeUn+OCkuaTjeS9nOOBp+OBjeOBvuOBmeOAggoKIVtVSeODouODg+OCr+OCouODg+ODl10oZG9jcy91aS1tb2NrdXAtamEucG5nKQoKKuODouODg+OCr+OCouODg+ODlzog4pGg5Y+O57iu5pmC44Gu5bO2IOKRoeWxlemWi+OCq+ODvOODie+8iExpcXVpZEdsYXNz6aKo77yJCuKRouWxlemWi+OCq+ODvOODie+8iOm7kuiDjOaZr++8ieKRo+acquWGjeeUn+aZguOBruOAjFNwb3RpZnnjgpLplovjgY/jgI3jg5zjgr/jg7MqCgojIyDmqZ/og70KCi0g5L2V44KC5YaN55Sf44GX44Gm44GE44Gq44GE44Go44GN44KCKirls7bjgYzluLjmmYLooajnpLoqKgotIOOCv+ODg+ODl+OBp+OCueODl+ODquODs+OCsOOBo+OBveOBhOOCouODi+ODoeODvOOCt+ODp+ODs+OBp+WxlemWi++8iOODkeODg+OBqOWHuuOBmeioreWumuOCguWPr++8iQotICoqU3BvdGlmeeWQq+OCgOWFqOODoeODh+OCo+OCouOCouODl+ODquWvvuW/nCoq77yITWVkaWFTZXNzaW9u57WM55Sx77yJCi0g44K444Oj44Kx44OD44OI44CB5puy5ZCN44O744Ki44O844OG44Kj44K544OI44CB5YmN44G477yP5YaN55Sf44O75YGc5q2i77yP5qyh44G4Ci0g44K344O844Kv5Y+v6IO944Gq5YaN55Sf5L2N572u44OQ44O877yLYDE6MjEgLyAzOjAwYOW9ouW8j+OBruaZgumWk+ihqOekugotIOWwj+OBleOCgeOBruODoeODh+OCo+OCoumfs+mHj+ODkOODvAotIOOCuOODo+OCseODg+ODiOOCv+ODg+ODl+OBp+WGjeeUn+WFg+OCouODl+ODquOCkumWi+OBjwotIOacquWGjeeUn+aZguOBr+OAjFNwb3RpZnnjgpLplovjgY/jgI3jg5zjgr/jg7MKLSBMaXF1aWRHbGFzc+miqO+8iOWNiumAj+aYju+8i+WFieayou+8ie+8j+m7kuiDjOaZr+OBruOCq+ODvOODieOAgeODgOODvOOCr+ODh+OCtuOCpOODswotIFVJ6KiA6Kqe44Gv56uv5pyr6KiA6Kqe44Gr6Ieq5YuV6L+95b6T77yI5pel5pys6Kqe77yP6Iux6Kqe44CB44Gd44KM5Lul5aSW44Gv6Iux6Kqe77yJCi0g5qiq55S76Z2i44O744Ot44OD44Kv55S76Z2i44Gn44Gv6Ieq5YuV44Gn6Z2e6KGo56S6Ci0g6Zu75rGg5raI6LK744Gv5pyA5bCP6ZmQ77yI5bO244Gv6Z2Z5q2i5o+P55S744CB5L2N572u44OQ44O85pu05paw44Gv5bGV6ZaL5Lit44Gu44G/77yJCgojIyDoqK3lrprpoIXnm64KCi0g5bO244Gu6KaL44Gf55uuOiDpu5IgLyDpgI/mmI4KLSDlsZXplotVSTogTGlxdWlkR2xhc3PpoqggLyDpu5Log4zmma8KLSDls7bjga7phY3nva7vvIjmqKrjg7vnuKbjgqrjg5Xjgrvjg4Pjg4jjgILjgrnjg4bjg7zjgr/jgrnjg5Djg7zjgavph43jga3jgovjgZPjgajjgoLlj6/og73vvIkKLSDls7bjga7lvaLvvIjpu5Ljga7loLTlkIg6IOW5heODu+mrmOOBleODu+inkuS4uO+8iQotIOWxlemWi1VJ44Gu5L2N572u77yI5bO244Go44Gv54us56uL44CC44OR44Oz44OB44Ob44O844Or5Zue6YG/55So77yJCi0g5oyZ5YuVOiDjg5Hjg4Pjgajlh7rjgosgLyBpUGhvbmXpoqjjgqLjg4vjg6Hjg7zjgrfjg6fjg7MKCiMjIOOCpOODs+OCueODiOODvOODq+aJi+mghgoKMS4gW1JlbGVhc2VzXShodHRwczovL2dpdGh1Yi5jb20vZXpzaXRlLTEyMzQvRHluYW1pY1BsYXllci0tLWlzbGFuZC1VaS9yZWxlYXNlcykKICAg44GL44KJIGBEeW5hbWljUGxheWVyLXYxLjEuYXBrYCDjgpLjg4Djgqbjg7Pjg63jg7zjg4njgZfjgabjgqTjg7Pjgrnjg4jjg7zjg6sKMi4g44Ki44OX44Oq44KS6ZaL44GN44CB6aCG44Gr6Kix5Y+v44GZ44KLCiAgIDEuICoq5LuW44Gu44Ki44OX44Oq44Gu5LiK44Gr6KGo56S6KirvvIjls7bjgpLmta7jgYvjgZvjgovjgZ/jgoHvvIkKICAgMi4gKirpgJrnn6XjgqLjgq/jgrvjgrkqKu+8iOWGjeeUn+S4reOCu+ODg+OCt+ODp+ODs+WPluW+l+OBq+W/heimge+8iQogICAzLiAqKuODpuODvOOCtuODvOijnOWKqSoq77yI5Lu75oSP44O75o6o5aWo44CC5bO244KS44K544OG44O844K/44K544OQ44O85YaF44Gr572u44GE44Gm44KCCiAgICAgIOOCv+ODg+ODl+OBp+OBjeOCi+OCiOOBhuOBq+OBmeOCi+OBn+OCgeOAgioq55S76Z2i44Gu5YaF5a6544Gv6Kqt44G/5Y+W44KK44G+44Gb44KTKirjgIIKICAgICAg44CM5Yi26ZmQ5LuY44GN6Kit5a6a44CN44Gn44OW44Ot44OD44Kv44GV44KM44KL5aC05ZCI44GvCiAgICAgIOioreWumuKGkuOCouODl+ODquKGkkR5bmFtaWNQbGF5ZXLihpLlj7PkuIrjg6Hjg4vjg6Xjg7zihpLjgIzliLbpmZDku5jjgY3oqK3lrprjgpLoqLHlj6/jgI3jgpLlhYjjgavvvIkKMy4g44CM5bO244KS6KGo56S677yI44K144O844OT44K56ZaL5aeL77yJ44CN44KS5oq844GZCgpBbmRyb2lkIDguMO+8iEFQSSAyNu+8ieS7peS4iuOAgk1vdG9yb2xhIHJhenIgNjBk77yIQW5kcm9pZCAxNu+8ieOBp+mWi+eZuuODu+WLleS9nOeiuuiqjeOAggoKIyMg5rOo5oSPCgotIExpcXVpZEdsYXNz44Gv55aR5Ly85YaN54++44Gn44GZ77yI5LuW44Ki44OX44Oq5LiK44Gu5pys54mp44Gu6IOM5pmv44G844GL44GX44GvQW5kcm9pZOOBruWItue0hOOBp+S4jeWPr++8iQotIFNwb3RpZnnnhKHmlpnniYjjgafjga/jgIzliY3jgbjjgI3jgYzlirnjgYvjgarjgYTloLTlkIjjgYzjgYLjgorjgb7jgZnvvIjjgrPjg57jg7Pjg4njga/pgIHkv6HjgZfjgabjgYTjgb7jgZnvvIkKLSBEeW5hbWljIElzbGFuZOOBr0FwcGxlIEluYy7jga7llYbmqJnjgafjgZnjgILmnKzjgqLjg5fjg6rjga9BcHBsZeOBqOOBr+eEoemWouS/guOBrgogIOeLrOeri+OBl+OBn+ODl+ODreOCuOOCp+OCr+ODiOOBp+OBmeOAglNwb3RpZnnjga9TcG90aWZ5IEFC44Gu5ZWG5qiZ44Gn44GZ44CCCgojIyDjg6njgqTjgrvjg7PjgrkKCltNSVRdKExJQ0VOU0UpCg==
+# DynamicPlayer - island UI
+
+A Dynamic Island-style floating music controller for Android.
+A small "island" stays at the top of your screen at all times — tap it and it
+expands into a music card where you can control whatever is playing, in
+Spotify or any other media app.
+
+![UI mockup](docs/ui-mockup-en.png)
+
+*Mockup: ① collapsed island ② expanded card (Liquid Glass style)
+③ expanded card (black) ④ idle state with "Open Spotify" button.
+Replace this with real screenshots later if you like.*
+
+## Features
+
+- **Always-visible island** at the top of the screen, even when nothing is playing
+- **Tap to expand** into a music card with a smooth, springy morph animation
+  (or instant pop, if you prefer)
+- **Works with Spotify and every other media app** — playback info comes from
+  Android's MediaSession API, so YouTube, Apple Music, podcast apps, etc.
+  all work the same way
+- Album artwork, track title and artist
+- Previous / play-pause / next buttons (sent to the playing app's MediaSession)
+- Seek bar with elapsed/total time (`1:21 / 3:00`), draggable to seek
+- Small media-volume slider
+- Tap the artwork to open the app that is playing
+- When nothing is playing, the card shows an **"Open Spotify"** button
+- Dark design, with a **Liquid Glass-style** translucent card or a plain black card
+- UI language follows your device language (Japanese / English; other languages use English)
+- Hidden automatically in landscape and on the lock screen
+- Very light on battery: the island is a static drawing, and the seek bar only
+  updates while the card is expanded
+
+## Customization
+
+In the app's settings screen you can adjust:
+
+- Island appearance: black / transparent
+- Expanded card style: Liquid Glass style / black
+- Island position (horizontal / vertical offset — it can overlap the status bar)
+- Island shape when black (width / height / corner radius)
+- Expanded card position (independent horizontal / vertical offset, handy for
+  avoiding a punch-hole camera)
+- Animation behavior: instant pop / iPhone-style animated expansion
+
+## Installation
+
+1. Download `DynamicPlayer-v1.1.apk` from the
+   [Releases](https://github.com/ezsite-1234/DynamicPlayer---island-Ui/releases)
+   page and install it (you may need to allow installing from your browser).
+2. Open the app and grant the permissions below, in order:
+   1. **Display over other apps** — so the island can float above other apps
+   2. **Notification access** — required by Android to read the active media
+      session (what's playing). DynamicPlayer does not read your notifications'
+      contents for any other purpose.
+   3. **Accessibility service** (optional, recommended) — lets the island sit
+      *inside* the status bar area and still receive taps there. The service
+      is declared with window-content retrieval disabled: **it does not read
+      your screen content**. It only provides a higher overlay layer.
+      - If Android blocks it as a "restricted setting", go to
+        Settings → Apps → DynamicPlayer → ⋮ menu → "Allow restricted settings"
+        first, then enable the accessibility service.
+3. Tap "Show island (start service)".
+
+Requires Android 8.0 (API 26) or later. Developed and tested on a
+Motorola razr 60d (Android 16).
+
+## Known limitations
+
+- The Liquid Glass look is a visual imitation (translucent gradient + gloss
+  highlight + glowing edge). Real background blur over other apps is not
+  possible due to Android restrictions.
+- On Spotify's free plan, the "previous" button may not work — that's a
+  Spotify-side restriction; the command is still sent.
+- No support for foldable cover displays.
+
+## Building from source
+
+Pure Java, no Gradle, no AndroidX. The UI is drawn with a custom `View`.
+
+You need JDK 17 and the Android SDK (platform 34 / build-tools 34.0.0)
+placed under `toolchain/` as `toolchain/jdk-17.0.21.1+2` and
+`toolchain/sdk` (adjust the paths at the top of `build.sh` if yours differ),
+then:
+
+```sh
+./build.sh
+# -> ~/workspace/your_files/DynamicPlayer-v1.1.apk (debug-signed)
+```
+
+The script runs aapt2 → javac → d8 → zipalign → apksigner.
+minSdk 26 / targetSdk 34, package `com.ezapps.dp`.
+
+## License
+
+[MIT](LICENSE)
+
+## Disclaimer
+
+Dynamic Island is a trademark of Apple Inc. This app is an independent
+project and is not affiliated with or endorsed by Apple.
+Spotify is a trademark of Spotify AB; this app is not affiliated with Spotify.
+"Liquid Glass" is used descriptively for the visual style only.
+
+---
+
+# 日本語
+
+Android向けの、Dynamic Island風フローティング音楽コントローラーです。
+画面上部に小さな「島」が常時表示され、タップすると音楽カードに展開して、
+Spotifyを含むすべてのメディアアプリの再生を操作できます。
+
+![UIモックアップ](docs/ui-mockup-ja.png)
+
+*モックアップ: ①収縮時の島 ②展開カード（LiquidGlass風）
+③展開カード（黒背景）④未再生時の「Spotifyを開く」ボタン*
+
+## 機能
+
+- 何も再生していないときも**島が常時表示**
+- タップでスプリングっぽいアニメーションで展開（パッと出す設定も可）
+- **Spotify含む全メディアアプリ対応**（MediaSession経由）
+- ジャケット、曲名・アーティスト、前へ／再生・停止／次へ
+- シーク可能な再生位置バー＋`1:21 / 3:00`形式の時間表示
+- 小さめのメディア音量バー
+- ジャケットタップで再生元アプリを開く
+- 未再生時は「Spotifyを開く」ボタン
+- LiquidGlass風（半透明＋光沢）／黒背景のカード、ダークデザイン
+- UI言語は端末言語に自動追従（日本語／英語、それ以外は英語）
+- 横画面・ロック画面では自動で非表示
+- 電池消費は最小限（島は静止描画、位置バー更新は展開中のみ）
+
+## 設定項目
+
+- 島の見た目: 黒 / 透明
+- 展開UI: LiquidGlass風 / 黒背景
+- 島の配置（横・縦オフセット。ステータスバーに重ねることも可能）
+- 島の形（黒の場合: 幅・高さ・角丸）
+- 展開UIの位置（島とは独立。パンチホール回避用）
+- 挙動: パッと出る / iPhone風アニメーション
+
+## インストール手順
+
+1. [Releases](https://github.com/ezsite-1234/DynamicPlayer---island-Ui/releases)
+   から `DynamicPlayer-v1.1.apk` をダウンロードしてインストール
+2. アプリを開き、順に許可する
+   1. **他のアプリの上に表示**（島を浮かせるため）
+   2. **通知アクセス**（再生中セッション取得に必要）
+   3. **ユーザー補助**（任意・推奨。島をステータスバー内に置いても
+      タップできるようにするため。**画面の内容は読み取りません**。
+      「制限付き設定」でブロックされる場合は
+      設定→アプリ→DynamicPlayer→右上メニュー→「制限付き設定を許可」を先に）
+3. 「島を表示（サービス開始）」を押す
+
+Android 8.0（API 26）以上。Motorola razr 60d（Android 16）で開発・動作確認。
+
+## 注意
+
+- LiquidGlassは疑似再現です（他アプリ上の本物の背景ぼかしはAndroidの制約で不可）
+- Spotify無料版では「前へ」が効かない場合があります（コマンドは送信しています）
+- Dynamic IslandはApple Inc.の商標です。本アプリはAppleとは無関係の
+  独立したプロジェクトです。SpotifyはSpotify ABの商標です。
+
+## ライセンス
+
+[MIT](LICENSE)

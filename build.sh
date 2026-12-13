@@ -1,1 +1,44 @@
-IyEvYmluL2Jhc2gKIyDmiYvkvZzmpa3jg5Pjg6vjg4k6IGFhcHQyIC0+IGphdmFjIC0+IGQ4IC0+IHppcGFsaWduIC0+IGFwa3NpZ25lcu+8iEdyYWRsZS9BbmRyb2lkWOS4jeS9v+eUqO+8iQpzZXQgLWUKY2QgIiQoZGlybmFtZSAiJDAiKSIKZXhwb3J0IEpBVkFfSE9NRT0iJFBXRC90b29sY2hhaW4vamRrLTE3LjAuMjEuMSsyIgpleHBvcnQgUEFUSD0iJEpBVkFfSE9NRS9iaW46JFBBVEgiClNESz0iJFBXRC90b29sY2hhaW4vc2RrIgpCVD0iJFNESy9idWlsZC10b29scy8zNC4wLjAiCkFORFJPSURfSkFSPSIkU0RLL3BsYXRmb3Jtcy9hbmRyb2lkLTM0L2FuZHJvaWQuamFyIgpPVVQ9IiRQV0QvYnVpbGQiCnJtIC1yZiAiJE9VVCI7IG1rZGlyIC1wICIkT1VUL2dlbiIgIiRPVVQvY2xhc3NlcyIgIiRPVVQvZGV4IgoKIyDjg6rjgr3jg7zjgrnjgrPjg7Pjg5HjgqTjg6vvvIbjg6rjg7Pjgq/vvIhtaW5TZGsyNiAvIHRhcmdldFNkazM077yJCiIkQlQvYWFwdDIiIGNvbXBpbGUgLS1kaXIgcmVzIC1vICIkT1VUL3Jlcy56aXAiCiIkQlQvYWFwdDIiIGxpbmsgLW8gIiRPVVQvdW5zaWduZWQuYXBrIiAtSSAiJEFORFJPSURfSkFSIiBcCiAgLS1tYW5pZmVzdCBBbmRyb2lkTWFuaWZlc3QueG1sIC0tamF2YSAiJE9VVC9nZW4iIFwKICAtLW1pbi1zZGstdmVyc2lvbiAyNiAtLXRhcmdldC1zZGstdmVyc2lvbiAzNCAiJE9VVC9yZXMuemlwIgoKIyBKYXZh44Kz44Oz44OR44Kk44OrCmZpbmQgc3JjICIkT1VUL2dlbiIgLW5hbWUgJyouamF2YScgPiAiJE9VVC9zb3VyY2VzLnR4dCIKamF2YWMgLWVuY29kaW5nIFVURi04IC1zb3VyY2UgOCAtdGFyZ2V0IDggLWNsYXNzcGF0aCAiJEFORFJPSURfSkFSIiBcCiAgLWQgIiRPVVQvY2xhc3NlcyIgQCIkT1VUL3NvdXJjZXMudHh0IiAyPiYxCgojIGRleOWMlgoiJEJUL2Q4IiAtLWxpYiAiJEFORFJPSURfSkFSIiAtLW1pbi1hcGkgMjYgLS1vdXRwdXQgIiRPVVQvZGV4IiBcCiAgJChmaW5kICIkT1VUL2NsYXNzZXMiIC1uYW1lICcqLmNsYXNzJykKCiMgY2xhc3Nlcy5kZXjjgpJBUEvjgbjov73liqAKY2QgIiRPVVQvZGV4IiAmJiB6aXAgLXEgIiRPVVQvdW5zaWduZWQuYXBrIiBjbGFzc2VzLmRleCAmJiBjZCAiJE9MRFBXRCIKCiMgemlwYWxpZ24KIiRCVC96aXBhbGlnbiIgLWYgNCAiJE9VVC91bnNpZ25lZC5hcGsiICIkT1VUL2FsaWduZWQuYXBrIgoKIyDjg4fjg5Djg4PjgrDnvbLlkI3vvIjnhKHjgZHjgozjgbDnlJ/miJDvvIkKaWYgWyAhIC1mIGRlYnVnLmtleXN0b3JlIF07IHRoZW4KICBrZXl0b29sIC1nZW5rZXlwYWlyIC1rZXlzdG9yZSBkZWJ1Zy5rZXlzdG9yZSAtc3RvcmVwYXNzIGFuZHJvaWQgLWtleXBhc3MgYW5kcm9pZCBcCiAgICAtYWxpYXMgYW5kcm9pZGRlYnVna2V5IC1rZXlhbGcgUlNBIC1rZXlzaXplIDIwNDggLXZhbGlkaXR5IDEwMDAwIFwKICAgIC1kbmFtZSAiQ049QW5kcm9pZCBEZWJ1ZyxPPUFuZHJvaWQsQz1VUyIgPi9kZXYvbnVsbCAyPiYxCmZpCm1rZGlyIC1wIH4vd29ya3NwYWNlL3lvdXJfZmlsZXMKIiRCVC9hcGtzaWduZXIiIHNpZ24gLS1rcyBkZWJ1Zy5rZXlzdG9yZSAtLWtzLXBhc3MgcGFzczphbmRyb2lkIFwKICAtLW91dCB+L3dvcmtzcGFjZS95b3VyX2ZpbGVzL0R5bmFtaWNQbGF5ZXItdjEuMS5hcGsgIiRPVVQvYWxpZ25lZC5hcGsiCiIkQlQvYXBrc2lnbmVyIiB2ZXJpZnkgfi93b3Jrc3BhY2UveW91cl9maWxlcy9EeW5hbWljUGxheWVyLXYxLjEuYXBrCmxzIC1sYSB+L3dvcmtzcGFjZS95b3VyX2ZpbGVzL0R5bmFtaWNQbGF5ZXItdjEuMS5hcGsK
+#!/bin/bash
+# 手作業ビルド: aapt2 -> javac -> d8 -> zipalign -> apksigner（Gradle/AndroidX不使用）
+set -e
+cd "$(dirname "$0")"
+export JAVA_HOME="$PWD/toolchain/jdk-17.0.21.1+2"
+export PATH="$JAVA_HOME/bin:$PATH"
+SDK="$PWD/toolchain/sdk"
+BT="$SDK/build-tools/34.0.0"
+ANDROID_JAR="$SDK/platforms/android-34/android.jar"
+OUT="$PWD/build"
+rm -rf "$OUT"; mkdir -p "$OUT/gen" "$OUT/classes" "$OUT/dex"
+
+# リソースコンパイル＆リンク（minSdk26 / targetSdk34）
+"$BT/aapt2" compile --dir res -o "$OUT/res.zip"
+"$BT/aapt2" link -o "$OUT/unsigned.apk" -I "$ANDROID_JAR" \
+  --manifest AndroidManifest.xml --java "$OUT/gen" \
+  --min-sdk-version 26 --target-sdk-version 34 "$OUT/res.zip"
+
+# Javaコンパイル
+find src "$OUT/gen" -name '*.java' > "$OUT/sources.txt"
+javac -encoding UTF-8 -source 8 -target 8 -classpath "$ANDROID_JAR" \
+  -d "$OUT/classes" @"$OUT/sources.txt" 2>&1
+
+# dex化
+"$BT/d8" --lib "$ANDROID_JAR" --min-api 26 --output "$OUT/dex" \
+  $(find "$OUT/classes" -name '*.class')
+
+# classes.dexをAPKへ追加
+cd "$OUT/dex" && zip -q "$OUT/unsigned.apk" classes.dex && cd "$OLDPWD"
+
+# zipalign
+"$BT/zipalign" -f 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
+
+# デバッグ署名（無ければ生成）
+if [ ! -f debug.keystore ]; then
+  keytool -genkeypair -keystore debug.keystore -storepass android -keypass android \
+    -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 \
+    -dname "CN=Android Debug,O=Android,C=US" >/dev/null 2>&1
+fi
+mkdir -p ~/workspace/your_files
+"$BT/apksigner" sign --ks debug.keystore --ks-pass pass:android \
+  --out ~/workspace/your_files/DynamicPlayer-v1.1.apk "$OUT/aligned.apk"
+"$BT/apksigner" verify ~/workspace/your_files/DynamicPlayer-v1.1.apk
+ls -la ~/workspace/your_files/DynamicPlayer-v1.1.apk

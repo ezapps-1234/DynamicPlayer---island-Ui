@@ -1,1 +1,238 @@
-cGFja2FnZSBjb20uZXphcHBzLmRwOwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5OwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbXBvbmVudE5hbWU7CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50OwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcjsKaW1wb3J0IGFuZHJvaWQubmV0LlVyaTsKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQ7CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZTsKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3M7CmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFV0aWxzOwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkJ1dHRvbjsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkxpbmVhckxheW91dDsKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlNjcm9sbFZpZXc7CmltcG9ydCBhbmRyb2lkLndpZGdldC5TZWVrQmFyOwppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXc7CgpwdWJsaWMgY2xhc3MgTWFpbkFjdGl2aXR5IGV4dGVuZHMgQWN0aXZpdHkgewogICAgcHJpdmF0ZSBQcmVmcyBwcmVmczsKICAgIHByaXZhdGUgVGV4dFZpZXcgc3RhdHVzOwoKICAgIEBPdmVycmlkZSBwcm90ZWN0ZWQgdm9pZCBvbkNyZWF0ZShCdW5kbGUgYikgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKGIpOwogICAgICAgIHByZWZzID0gbmV3IFByZWZzKHRoaXMpOwogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMzMpIHsKICAgICAgICAgICAgcmVxdWVzdFBlcm1pc3Npb25zKG5ldyBTdHJpbmdbXXsiYW5kcm9pZC5wZXJtaXNzaW9uLlBPU1RfTk9USUZJQ0FUSU9OUyJ9LCAxKTsKICAgICAgICB9CgogICAgICAgIFNjcm9sbFZpZXcgc2Nyb2xsID0gbmV3IFNjcm9sbFZpZXcodGhpcyk7CiAgICAgICAgc2Nyb2xsLnNldEJhY2tncm91bmRDb2xvcihDb2xvci5yZ2IoMTQsIDE0LCAxOCkpOwogICAgICAgIExpbmVhckxheW91dCByb290ID0gbmV3IExpbmVhckxheW91dCh0aGlzKTsKICAgICAgICByb290LnNldE9yaWVudGF0aW9uKExpbmVhckxheW91dC5WRVJUSUNBTCk7CiAgICAgICAgaW50IHBhZCA9IGRwKDIwKTsKICAgICAgICByb290LnNldFBhZGRpbmcocGFkLCBwYWQsIHBhZCwgcGFkKTsKICAgICAgICBzY3JvbGwuYWRkVmlldyhyb290KTsKCiAgICAgICAgVGV4dFZpZXcgdGl0bGUgPSB0ZXh0KGdldFN0cmluZyhSLnN0cmluZy5hcHBfbmFtZSksIDI2LCB0cnVlKTsKICAgICAgICByb290LmFkZFZpZXcodGl0bGUpOwogICAgICAgIHN0YXR1cyA9IHRleHQoIiIsIDE0LCBmYWxzZSk7CiAgICAgICAgc3RhdHVzLnNldFRleHRDb2xvcihDb2xvci5yZ2IoMTcwLCAxNzUsIDE5MCkpOwogICAgICAgIHJvb3QuYWRkVmlldyhzdGF0dXMpOwoKICAgICAgICByb290LmFkZFZpZXcoaGVhZGVyKGdldFN0cmluZyhSLnN0cmluZy5zZWN0aW9uX3Blcm1pc3Npb25zKSkpOwogICAgICAgIHJvb3QuYWRkVmlldyhidXR0b24oZ2V0U3RyaW5nKFIuc3RyaW5nLmJ0bl9vdmVybGF5KSwgdiAtPiB7CiAgICAgICAgICAgIEludGVudCBpID0gbmV3IEludGVudChTZXR0aW5ncy5BQ1RJT05fTUFOQUdFX09WRVJMQVlfUEVSTUlTU0lPTiwKICAgICAgICAgICAgICAgICAgICBVcmkucGFyc2UoInBhY2thZ2U6IiArIGdldFBhY2thZ2VOYW1lKCkpKTsKICAgICAgICAgICAgc3RhcnRBY3Rpdml0eShpKTsKICAgICAgICB9KSk7CiAgICAgICAgcm9vdC5hZGRWaWV3KGJ1dHRvbihnZXRTdHJpbmcoUi5zdHJpbmcuYnRuX25vdGlmaWNhdGlvbl9hY2Nlc3MpLCB2IC0+CiAgICAgICAgICAgICAgICBzdGFydEFjdGl2aXR5KG5ldyBJbnRlbnQoU2V0dGluZ3MuQUNUSU9OX05PVElGSUNBVElPTl9MSVNURU5FUl9TRVRUSU5HUykpKSk7CiAgICAgICAgcm9vdC5hZGRWaWV3KGJ1dHRvbihnZXRTdHJpbmcoUi5zdHJpbmcuYnRuX2FjY2Vzc2liaWxpdHkpLCB2IC0+CiAgICAgICAgICAgICAgICBzdGFydEFjdGl2aXR5KG5ldyBJbnRlbnQoU2V0dGluZ3MuQUNUSU9OX0FDQ0VTU0lCSUxJVFlfU0VUVElOR1MpKSkpOwogICAgICAgIFRleHRWaWV3IGExMXlOb3RlID0gdGV4dChnZXRTdHJpbmcoUi5zdHJpbmcuYWNjZXNzaWJpbGl0eV9ub3RlKSwgMTMsIGZhbHNlKTsKICAgICAgICBhMTF5Tm90ZS5zZXRUZXh0Q29sb3IoQ29sb3IucmdiKDE1MCwgMTU1LCAxNzApKTsKICAgICAgICByb290LmFkZFZpZXcoYTExeU5vdGUpOwogICAgICAgIHJvb3QuYWRkVmlldyhidXR0b24oZ2V0U3RyaW5nKFIuc3RyaW5nLmJ0bl9zdGFydCksIHYgLT4gewogICAgICAgICAgICBpZiAoIVNldHRpbmdzLmNhbkRyYXdPdmVybGF5cyh0aGlzKSAmJiAhaXNBY2Nlc3NpYmlsaXR5RW5hYmxlZCgpKSB7CiAgICAgICAgICAgICAgICBzdGF0dXMuc2V0VGV4dChSLnN0cmluZy5tc2dfbmVlZF9wZXJtaXNzaW9uKTsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICBJbnRlbnQgaSA9IG5ldyBJbnRlbnQodGhpcywgSXNsYW5kU2VydmljZS5jbGFzcyk7CiAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMjYpIHN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2UoaSk7CiAgICAgICAgICAgIGVsc2Ugc3RhcnRTZXJ2aWNlKGkpOwogICAgICAgICAgICByZWZyZXNoU3RhdHVzKCk7CiAgICAgICAgfSkpOwogICAgICAgIHJvb3QuYWRkVmlldyhidXR0b24oZ2V0U3RyaW5nKFIuc3RyaW5nLmJ0bl9zdG9wKSwgdiAtPiB7CiAgICAgICAgICAgIHN0b3BTZXJ2aWNlKG5ldyBJbnRlbnQodGhpcywgSXNsYW5kU2VydmljZS5jbGFzcykpOwogICAgICAgICAgICByZWZyZXNoU3RhdHVzKCk7CiAgICAgICAgfSkpOwoKICAgICAgICByb290LmFkZFZpZXcoaGVhZGVyKGdldFN0cmluZyhSLnN0cmluZy5zZWN0aW9uX2lzbGFuZF9zdHlsZSkpKTsKICAgICAgICByb290LmFkZFZpZXcoY2hvaWNlUm93KG5ldyBTdHJpbmdbXXtnZXRTdHJpbmcoUi5zdHJpbmcuaXNsYW5kX2JsYWNrKSwgZ2V0U3RyaW5nKFIuc3RyaW5nLmlzbGFuZF90cmFuc3BhcmVudCl9LCBQcmVmcy5JU0xBTkRfU1RZTEUsIDApKTsKICAgICAgICByb290LmFkZFZpZXcoaGVhZGVyKGdldFN0cmluZyhSLnN0cmluZy5zZWN0aW9uX2V4cGFuZGVkX3N0eWxlKSkpOwogICAgICAgIHJvb3QuYWRkVmlldyhjaG9pY2VSb3cobmV3IFN0cmluZ1tde2dldFN0cmluZyhSLnN0cmluZy5leHBhbmRlZF9nbGFzcyksIGdldFN0cmluZyhSLnN0cmluZy5leHBhbmRlZF9ibGFjayl9LCBQcmVmcy5FWFBBTkRFRF9TVFlMRSwgMCkpOwogICAgICAgIHJvb3QuYWRkVmlldyhoZWFkZXIoZ2V0U3RyaW5nKFIuc3RyaW5nLnNlY3Rpb25fYW5pbWF0aW9uKSkpOwogICAgICAgIHJvb3QuYWRkVmlldyhjaG9pY2VSb3cobmV3IFN0cmluZ1tde2dldFN0cmluZyhSLnN0cmluZy5hbmltX2luc3RhbnQpLCBnZXRTdHJpbmcoUi5zdHJpbmcuYW5pbV9pcGhvbmUpfSwgUHJlZnMuQU5JTSwgMSkpOwoKICAgICAgICByb290LmFkZFZpZXcoaGVhZGVyKGdldFN0cmluZyhSLnN0cmluZy5zZWN0aW9uX2lzbGFuZF9wb3NpdGlvbikpKTsKICAgICAgICByb290LmFkZFZpZXcoc2xpZGVyKGdldFN0cmluZyhSLnN0cmluZy5vZmZzZXRfeCksIFByZWZzLk9GRlNFVF9YLCAtMTIwLCAxMjAsIDAsICJkcCIpKTsKICAgICAgICByb290LmFkZFZpZXcoc2xpZGVyKGdldFN0cmluZyhSLnN0cmluZy5vZmZzZXRfeV9zdGF0dXNiYXIpLCBQcmVmcy5PRkZTRVRfWSwgLTgwLCAxMjAsIDEwLCAiZHAiKSk7CgogICAgICAgIHJvb3QuYWRkVmlldyhoZWFkZXIoZ2V0U3RyaW5nKFIuc3RyaW5nLnNlY3Rpb25fZXhwYW5kZWRfcG9zaXRpb24pKSk7CiAgICAgICAgVGV4dFZpZXcgZXhwTm90ZSA9IHRleHQoZ2V0U3RyaW5nKFIuc3RyaW5nLmV4cGFuZGVkX3Bvc2l0aW9uX25vdGUpLCAxMywgZmFsc2UpOwogICAgICAgIGV4cE5vdGUuc2V0VGV4dENvbG9yKENvbG9yLnJnYigxNTAsIDE1NSwgMTcwKSk7CiAgICAgICAgcm9vdC5hZGRWaWV3KGV4cE5vdGUpOwogICAgICAgIHJvb3QuYWRkVmlldyhzbGlkZXIoZ2V0U3RyaW5nKFIuc3RyaW5nLm9mZnNldF9ob3Jpem9udGFsKSwgUHJlZnMuRVhQQU5ERURfT0ZGU0VUX1gsIC0xNjAsIDE2MCwgMCwgImRwIikpOwogICAgICAgIHJvb3QuYWRkVmlldyhzbGlkZXIoZ2V0U3RyaW5nKFIuc3RyaW5nLm9mZnNldF92ZXJ0aWNhbCksIFByZWZzLkVYUEFOREVEX09GRlNFVF9ZLCAtODAsIDIwMCwgMCwgImRwIikpOwoKICAgICAgICByb290LmFkZFZpZXcoaGVhZGVyKGdldFN0cmluZyhSLnN0cmluZy5zZWN0aW9uX2lzbGFuZF9zaGFwZSkpKTsKICAgICAgICByb290LmFkZFZpZXcoc2xpZGVyKGdldFN0cmluZyhSLnN0cmluZy5zaGFwZV93aWR0aCksIFByZWZzLklTTEFORF9XLCA4MCwgMjIwLCAxMjYsICJkcCIpKTsKICAgICAgICByb290LmFkZFZpZXcoc2xpZGVyKGdldFN0cmluZyhSLnN0cmluZy5zaGFwZV9oZWlnaHQpLCBQcmVmcy5JU0xBTkRfSCwgMjgsIDYwLCAzNywgImRwIikpOwogICAgICAgIHJvb3QuYWRkVmlldyhzbGlkZXIoZ2V0U3RyaW5nKFIuc3RyaW5nLnNoYXBlX2Nvcm5lciksIFByZWZzLkNPUk5FUiwgNiwgMzAsIDE5LCAiZHAiKSk7CgogICAgICAgIFRleHRWaWV3IG5vdGUgPSB0ZXh0KGdldFN0cmluZyhSLnN0cmluZy51c2FnZV9ub3RlKSwgMTMsIGZhbHNlKTsKICAgICAgICBub3RlLnNldFRleHRDb2xvcihDb2xvci5yZ2IoMTUwLCAxNTUsIDE3MCkpOwogICAgICAgIHJvb3QuYWRkVmlldyhub3RlKTsKCiAgICAgICAgc2V0Q29udGVudFZpZXcoc2Nyb2xsKTsKICAgIH0KCiAgICBAT3ZlcnJpZGUgcHJvdGVjdGVkIHZvaWQgb25SZXN1bWUoKSB7CiAgICAgICAgc3VwZXIub25SZXN1bWUoKTsKICAgICAgICByZWZyZXNoU3RhdHVzKCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHJlZnJlc2hTdGF0dXMoKSB7CiAgICAgICAgYm9vbGVhbiBvdmVybGF5ID0gU2V0dGluZ3MuY2FuRHJhd092ZXJsYXlzKHRoaXMpOwogICAgICAgIGJvb2xlYW4gbm90aWYgPSBpc05vdGlmRW5hYmxlZCgpOwogICAgICAgIGJvb2xlYW4gYTExeSA9IGlzQWNjZXNzaWJpbGl0eUVuYWJsZWQoKTsKICAgICAgICBib29sZWFuIHJ1bm5pbmcgPSBJc2xhbmRTZXJ2aWNlLmluc3RhbmNlICE9IG51bGw7CiAgICAgICAgc3RhdHVzLnNldFRleHQoZ2V0U3RyaW5nKFIuc3RyaW5nLnN0YXR1c19vdmVybGF5LAogICAgICAgICAgICAgICAgICAgICAgICBnZXRTdHJpbmcob3ZlcmxheSA/IFIuc3RyaW5nLnN0YXR1c19ncmFudGVkIDogUi5zdHJpbmcuc3RhdHVzX25vdF9ncmFudGVkKSkKICAgICAgICAgICAgICAgICsgIiAvICIgKyBnZXRTdHJpbmcoUi5zdHJpbmcuc3RhdHVzX25vdGlmaWNhdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgZ2V0U3RyaW5nKG5vdGlmID8gUi5zdHJpbmcuc3RhdHVzX2dyYW50ZWQgOiBSLnN0cmluZy5zdGF0dXNfbm90X2dyYW50ZWQpKQogICAgICAgICAgICAgICAgKyAiIC8gIiArIGdldFN0cmluZyhSLnN0cmluZy5zdGF0dXNfYWNjZXNzaWJpbGl0eSwKICAgICAgICAgICAgICAgICAgICAgICAgZ2V0U3RyaW5nKGExMXkgPyBSLnN0cmluZy5zdGF0dXNfZW5hYmxlZCA6IFIuc3RyaW5nLnN0YXR1c19kaXNhYmxlZCkpCiAgICAgICAgICAgICAgICArICIgLyAiICsgZ2V0U3RyaW5nKFIuc3RyaW5nLnN0YXR1c19pc2xhbmQsCiAgICAgICAgICAgICAgICAgICAgICAgIGdldFN0cmluZyhydW5uaW5nID8gUi5zdHJpbmcuc3RhdHVzX3Nob3dpbmcgOiBSLnN0cmluZy5zdGF0dXNfc3RvcHBlZCkpKTsKICAgIH0KCiAgICBwcml2YXRlIGJvb2xlYW4gaXNOb3RpZkVuYWJsZWQoKSB7CiAgICAgICAgU3RyaW5nIGZsYXQgPSBTZXR0aW5ncy5TZWN1cmUuZ2V0U3RyaW5nKGdldENvbnRlbnRSZXNvbHZlcigpLAogICAgICAgICAgICAgICAgImVuYWJsZWRfbm90aWZpY2F0aW9uX2xpc3RlbmVycyIpOwogICAgICAgIGlmIChUZXh0VXRpbHMuaXNFbXB0eShmbGF0KSkgcmV0dXJuIGZhbHNlOwogICAgICAgIFN0cmluZyBtZSA9IG5ldyBDb21wb25lbnROYW1lKHRoaXMsIE5vdGlmTGlzdGVuZXIuY2xhc3MpLmZsYXR0ZW5Ub1N0cmluZygpOwogICAgICAgIGZvciAoU3RyaW5nIHMgOiBmbGF0LnNwbGl0KCI6IikpIHsKICAgICAgICAgICAgaWYgKHMuZXF1YWxzKG1lKSB8fCBzLnN0YXJ0c1dpdGgoZ2V0UGFja2FnZU5hbWUoKSArICIvIikpIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcHJpdmF0ZSBib29sZWFuIGlzQWNjZXNzaWJpbGl0eUVuYWJsZWQoKSB7CiAgICAgICAgaWYgKElzbGFuZEFjY2Vzc2liaWxpdHlTZXJ2aWNlLmluc3RhbmNlICE9IG51bGwpIHJldHVybiB0cnVlOwogICAgICAgIFN0cmluZyBmbGF0ID0gU2V0dGluZ3MuU2VjdXJlLmdldFN0cmluZyhnZXRDb250ZW50UmVzb2x2ZXIoKSwKICAgICAgICAgICAgICAgIFNldHRpbmdzLlNlY3VyZS5FTkFCTEVEX0FDQ0VTU0lCSUxJVFlfU0VSVklDRVMpOwogICAgICAgIGlmIChUZXh0VXRpbHMuaXNFbXB0eShmbGF0KSkgcmV0dXJuIGZhbHNlOwogICAgICAgIFN0cmluZyBtZSA9IG5ldyBDb21wb25lbnROYW1lKHRoaXMsIElzbGFuZEFjY2Vzc2liaWxpdHlTZXJ2aWNlLmNsYXNzKS5mbGF0dGVuVG9TdHJpbmcoKTsKICAgICAgICBmb3IgKFN0cmluZyBzIDogZmxhdC5zcGxpdCgiOiIpKSB7CiAgICAgICAgICAgIGlmIChzLmVxdWFsc0lnbm9yZUNhc2UobWUpKSByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQoKICAgIHByaXZhdGUgaW50IGRwKGZsb2F0IHYpIHsKICAgICAgICByZXR1cm4gTWF0aC5yb3VuZCh2ICogZ2V0UmVzb3VyY2VzKCkuZ2V0RGlzcGxheU1ldHJpY3MoKS5kZW5zaXR5KTsKICAgIH0KCiAgICBwcml2YXRlIFRleHRWaWV3IHRleHQoU3RyaW5nIHMsIGludCBzcCwgYm9vbGVhbiBib2xkKSB7CiAgICAgICAgVGV4dFZpZXcgdCA9IG5ldyBUZXh0Vmlldyh0aGlzKTsKICAgICAgICB0LnNldFRleHQocyk7CiAgICAgICAgdC5zZXRUZXh0U2l6ZShzcCk7CiAgICAgICAgdC5zZXRUZXh0Q29sb3IoQ29sb3IuV0hJVEUpOwogICAgICAgIGlmIChib2xkKSB0LnNldFR5cGVmYWNlKHQuZ2V0VHlwZWZhY2UoKSwgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZS5CT0xEKTsKICAgICAgICB0LnNldFBhZGRpbmcoMCwgZHAoNCksIDAsIGRwKDQpKTsKICAgICAgICByZXR1cm4gdDsKICAgIH0KCiAgICBwcml2YXRlIFRleHRWaWV3IGhlYWRlcihTdHJpbmcgcykgewogICAgICAgIFRleHRWaWV3IHQgPSB0ZXh0KHMsIDE3LCB0cnVlKTsKICAgICAgICB0LnNldFBhZGRpbmcoMCwgZHAoMjIpLCAwLCBkcCg2KSk7CiAgICAgICAgcmV0dXJuIHQ7CiAgICB9CgogICAgcHJpdmF0ZSBCdXR0b24gYnV0dG9uKFN0cmluZyBzLCBhbmRyb2lkLnZpZXcuVmlldy5PbkNsaWNrTGlzdGVuZXIgbCkgewogICAgICAgIEJ1dHRvbiBiID0gbmV3IEJ1dHRvbih0aGlzKTsKICAgICAgICBiLnNldFRleHQocyk7CiAgICAgICAgYi5zZXRBbGxDYXBzKGZhbHNlKTsKICAgICAgICBiLnNldE9uQ2xpY2tMaXN0ZW5lcihsKTsKICAgICAgICBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zIGxwID0gbmV3IExpbmVhckxheW91dC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpOwogICAgICAgIGxwLmJvdHRvbU1hcmdpbiA9IGRwKDgpOwogICAgICAgIGIuc2V0TGF5b3V0UGFyYW1zKGxwKTsKICAgICAgICByZXR1cm4gYjsKICAgIH0KCiAgICBwcml2YXRlIExpbmVhckxheW91dCBjaG9pY2VSb3coU3RyaW5nW10gbGFiZWxzLCBTdHJpbmcga2V5LCBpbnQgZGVmKSB7CiAgICAgICAgTGluZWFyTGF5b3V0IHJvdyA9IG5ldyBMaW5lYXJMYXlvdXQodGhpcyk7CiAgICAgICAgcm93LnNldE9yaWVudGF0aW9uKExpbmVhckxheW91dC5IT1JJWk9OVEFMKTsKICAgICAgICBCdXR0b25bXSBidG5zID0gbmV3IEJ1dHRvbltsYWJlbHMubGVuZ3RoXTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGxhYmVscy5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBmaW5hbCBpbnQgaWR4ID0gaTsKICAgICAgICAgICAgQnV0dG9uIGIgPSBuZXcgQnV0dG9uKHRoaXMpOwogICAgICAgICAgICBiLnNldFRleHQobGFiZWxzW2ldKTsKICAgICAgICAgICAgYi5zZXRBbGxDYXBzKGZhbHNlKTsKICAgICAgICAgICAgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcyBscCA9IG5ldyBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgICAgIDAsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5ULCAxZik7CiAgICAgICAgICAgIGxwLnJpZ2h0TWFyZ2luID0gZHAoNik7CiAgICAgICAgICAgIGIuc2V0TGF5b3V0UGFyYW1zKGxwKTsKICAgICAgICAgICAgYi5zZXRPbkNsaWNrTGlzdGVuZXIodiAtPiB7CiAgICAgICAgICAgICAgICBwcmVmcy5wdXQoa2V5LCBpZHgpOwogICAgICAgICAgICAgICAgcGFpbnRDaG9pY2VzKGJ0bnMsIGtleSwgZGVmKTsKICAgICAgICAgICAgICAgIG5vdGlmeVNlcnZpY2UoKTsKICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIGJ0bnNbaV0gPSBiOwogICAgICAgICAgICByb3cuYWRkVmlldyhiKTsKICAgICAgICB9CiAgICAgICAgcGFpbnRDaG9pY2VzKGJ0bnMsIGtleSwgZGVmKTsKICAgICAgICByZXR1cm4gcm93OwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBwYWludENob2ljZXMoQnV0dG9uW10gYnRucywgU3RyaW5nIGtleSwgaW50IGRlZikgewogICAgICAgIGludCBjdXIgPSBwcmVmcy5nZXQoa2V5LCBkZWYpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgYnRucy5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBidG5zW2ldLnNldEJhY2tncm91bmRDb2xvcihpID09IGN1cgogICAgICAgICAgICAgICAgICAgID8gQ29sb3IucmdiKDMwLCAxNDAsIDgwKSA6IENvbG9yLnJnYig0NCwgNDYsIDU2KSk7CiAgICAgICAgICAgIGJ0bnNbaV0uc2V0VGV4dENvbG9yKENvbG9yLldISVRFKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBMaW5lYXJMYXlvdXQgc2xpZGVyKFN0cmluZyBsYWJlbCwgU3RyaW5nIGtleSwgaW50IG1pbiwgaW50IG1heCwgaW50IGRlZiwgU3RyaW5nIHVuaXQpIHsKICAgICAgICBMaW5lYXJMYXlvdXQgYm94ID0gbmV3IExpbmVhckxheW91dCh0aGlzKTsKICAgICAgICBib3guc2V0T3JpZW50YXRpb24oTGluZWFyTGF5b3V0LlZFUlRJQ0FMKTsKICAgICAgICBUZXh0VmlldyB0ID0gdGV4dCgiIiwgMTQsIGZhbHNlKTsKICAgICAgICBib3guYWRkVmlldyh0KTsKICAgICAgICBTZWVrQmFyIHNiID0gbmV3IFNlZWtCYXIodGhpcyk7CiAgICAgICAgc2Iuc2V0TWF4KG1heCAtIG1pbik7CiAgICAgICAgc2Iuc2V0UHJvZ3Jlc3MocHJlZnMuZ2V0KGtleSwgZGVmKSAtIG1pbik7CiAgICAgICAgdC5zZXRUZXh0KGxhYmVsICsgIjogIiArIHByZWZzLmdldChrZXksIGRlZikgKyB1bml0KTsKICAgICAgICBzYi5zZXRPblNlZWtCYXJDaGFuZ2VMaXN0ZW5lcihuZXcgU2Vla0Jhci5PblNlZWtCYXJDaGFuZ2VMaXN0ZW5lcigpIHsKICAgICAgICAgICAgQE92ZXJyaWRlIHB1YmxpYyB2b2lkIG9uUHJvZ3Jlc3NDaGFuZ2VkKFNlZWtCYXIgcywgaW50IHByb2csIGJvb2xlYW4gZnJvbVVzZXIpIHsKICAgICAgICAgICAgICAgIGludCB2ID0gcHJvZyArIG1pbjsKICAgICAgICAgICAgICAgIHQuc2V0VGV4dChsYWJlbCArICI6ICIgKyB2ICsgdW5pdCk7CiAgICAgICAgICAgICAgICBwcmVmcy5wdXQoa2V5LCB2KTsKICAgICAgICAgICAgICAgIG5vdGlmeVNlcnZpY2UoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBAT3ZlcnJpZGUgcHVibGljIHZvaWQgb25TdGFydFRyYWNraW5nVG91Y2goU2Vla0JhciBzKSB7IH0KICAgICAgICAgICAgQE92ZXJyaWRlIHB1YmxpYyB2b2lkIG9uU3RvcFRyYWNraW5nVG91Y2goU2Vla0JhciBzKSB7IH0KICAgICAgICB9KTsKICAgICAgICBib3guYWRkVmlldyhzYik7CiAgICAgICAgcmV0dXJuIGJveDsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgbm90aWZ5U2VydmljZSgpIHsKICAgICAgICBJc2xhbmRTZXJ2aWNlIHMgPSBJc2xhbmRTZXJ2aWNlLmluc3RhbmNlOwogICAgICAgIGlmIChzICE9IG51bGwpIHMucmVmcmVzaExheW91dCgpOwogICAgfQp9Cg==
+package com.ezapps.dp;
+
+import android.app.Activity;
+import android.content.ComponentName;
+import android.content.Intent;
+import android.graphics.Color;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.provider.Settings;
+import android.text.TextUtils;
+import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.SeekBar;
+import android.widget.TextView;
+
+public class MainActivity extends Activity {
+    private Prefs prefs;
+    private TextView status;
+
+    @Override protected void onCreate(Bundle b) {
+        super.onCreate(b);
+        prefs = new Prefs(this);
+        if (Build.VERSION.SDK_INT >= 33) {
+            requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, 1);
+        }
+
+        ScrollView scroll = new ScrollView(this);
+        scroll.setBackgroundColor(Color.rgb(14, 14, 18));
+        LinearLayout root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        int pad = dp(20);
+        root.setPadding(pad, pad, pad, pad);
+        scroll.addView(root);
+
+        TextView title = text(getString(R.string.app_name), 26, true);
+        root.addView(title);
+        status = text("", 14, false);
+        status.setTextColor(Color.rgb(170, 175, 190));
+        root.addView(status);
+
+        root.addView(header(getString(R.string.section_permissions)));
+        root.addView(button(getString(R.string.btn_overlay), v -> {
+            Intent i = new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                    Uri.parse("package:" + getPackageName()));
+            startActivity(i);
+        }));
+        root.addView(button(getString(R.string.btn_notification_access), v ->
+                startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS))));
+        root.addView(button(getString(R.string.btn_accessibility), v ->
+                startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))));
+        TextView a11yNote = text(getString(R.string.accessibility_note), 13, false);
+        a11yNote.setTextColor(Color.rgb(150, 155, 170));
+        root.addView(a11yNote);
+        root.addView(button(getString(R.string.btn_start), v -> {
+            if (!Settings.canDrawOverlays(this) && !isAccessibilityEnabled()) {
+                status.setText(R.string.msg_need_permission);
+                return;
+            }
+            Intent i = new Intent(this, IslandService.class);
+            if (Build.VERSION.SDK_INT >= 26) startForegroundService(i);
+            else startService(i);
+            refreshStatus();
+        }));
+        root.addView(button(getString(R.string.btn_stop), v -> {
+            stopService(new Intent(this, IslandService.class));
+            refreshStatus();
+        }));
+
+        root.addView(header(getString(R.string.section_island_style)));
+        root.addView(choiceRow(new String[]{getString(R.string.island_black), getString(R.string.island_transparent)}, Prefs.ISLAND_STYLE, 0));
+        root.addView(header(getString(R.string.section_expanded_style)));
+        root.addView(choiceRow(new String[]{getString(R.string.expanded_glass), getString(R.string.expanded_black)}, Prefs.EXPANDED_STYLE, 0));
+        root.addView(header(getString(R.string.section_animation)));
+        root.addView(choiceRow(new String[]{getString(R.string.anim_instant), getString(R.string.anim_iphone)}, Prefs.ANIM, 1));
+
+        root.addView(header(getString(R.string.section_island_position)));
+        root.addView(slider(getString(R.string.offset_x), Prefs.OFFSET_X, -120, 120, 0, "dp"));
+        root.addView(slider(getString(R.string.offset_y_statusbar), Prefs.OFFSET_Y, -80, 120, 10, "dp"));
+
+        root.addView(header(getString(R.string.section_expanded_position)));
+        TextView expNote = text(getString(R.string.expanded_position_note), 13, false);
+        expNote.setTextColor(Color.rgb(150, 155, 170));
+        root.addView(expNote);
+        root.addView(slider(getString(R.string.offset_horizontal), Prefs.EXPANDED_OFFSET_X, -160, 160, 0, "dp"));
+        root.addView(slider(getString(R.string.offset_vertical), Prefs.EXPANDED_OFFSET_Y, -80, 200, 0, "dp"));
+
+        root.addView(header(getString(R.string.section_island_shape)));
+        root.addView(slider(getString(R.string.shape_width), Prefs.ISLAND_W, 80, 220, 126, "dp"));
+        root.addView(slider(getString(R.string.shape_height), Prefs.ISLAND_H, 28, 60, 37, "dp"));
+        root.addView(slider(getString(R.string.shape_corner), Prefs.CORNER, 6, 30, 19, "dp"));
+
+        TextView note = text(getString(R.string.usage_note), 13, false);
+        note.setTextColor(Color.rgb(150, 155, 170));
+        root.addView(note);
+
+        setContentView(scroll);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        refreshStatus();
+    }
+
+    private void refreshStatus() {
+        boolean overlay = Settings.canDrawOverlays(this);
+        boolean notif = isNotifEnabled();
+        boolean a11y = isAccessibilityEnabled();
+        boolean running = IslandService.instance != null;
+        status.setText(getString(R.string.status_overlay,
+                        getString(overlay ? R.string.status_granted : R.string.status_not_granted))
+                + " / " + getString(R.string.status_notification,
+                        getString(notif ? R.string.status_granted : R.string.status_not_granted))
+                + " / " + getString(R.string.status_accessibility,
+                        getString(a11y ? R.string.status_enabled : R.string.status_disabled))
+                + " / " + getString(R.string.status_island,
+                        getString(running ? R.string.status_showing : R.string.status_stopped)));
+    }
+
+    private boolean isNotifEnabled() {
+        String flat = Settings.Secure.getString(getContentResolver(),
+                "enabled_notification_listeners");
+        if (TextUtils.isEmpty(flat)) return false;
+        String me = new ComponentName(this, NotifListener.class).flattenToString();
+        for (String s : flat.split(":")) {
+            if (s.equals(me) || s.startsWith(getPackageName() + "/")) return true;
+        }
+        return false;
+    }
+
+    private boolean isAccessibilityEnabled() {
+        if (IslandAccessibilityService.instance != null) return true;
+        String flat = Settings.Secure.getString(getContentResolver(),
+                Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
+        if (TextUtils.isEmpty(flat)) return false;
+        String me = new ComponentName(this, IslandAccessibilityService.class).flattenToString();
+        for (String s : flat.split(":")) {
+            if (s.equalsIgnoreCase(me)) return true;
+        }
+        return false;
+    }
+
+    private int dp(float v) {
+        return Math.round(v * getResources().getDisplayMetrics().density);
+    }
+
+    private TextView text(String s, int sp, boolean bold) {
+        TextView t = new TextView(this);
+        t.setText(s);
+        t.setTextSize(sp);
+        t.setTextColor(Color.WHITE);
+        if (bold) t.setTypeface(t.getTypeface(), android.graphics.Typeface.BOLD);
+        t.setPadding(0, dp(4), 0, dp(4));
+        return t;
+    }
+
+    private TextView header(String s) {
+        TextView t = text(s, 17, true);
+        t.setPadding(0, dp(22), 0, dp(6));
+        return t;
+    }
+
+    private Button button(String s, android.view.View.OnClickListener l) {
+        Button b = new Button(this);
+        b.setText(s);
+        b.setAllCaps(false);
+        b.setOnClickListener(l);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        lp.bottomMargin = dp(8);
+        b.setLayoutParams(lp);
+        return b;
+    }
+
+    private LinearLayout choiceRow(String[] labels, String key, int def) {
+        LinearLayout row = new LinearLayout(this);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        Button[] btns = new Button[labels.length];
+        for (int i = 0; i < labels.length; i++) {
+            final int idx = i;
+            Button b = new Button(this);
+            b.setText(labels[i]);
+            b.setAllCaps(false);
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
+                    0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+            lp.rightMargin = dp(6);
+            b.setLayoutParams(lp);
+            b.setOnClickListener(v -> {
+                prefs.put(key, idx);
+                paintChoices(btns, key, def);
+                notifyService();
+            });
+            btns[i] = b;
+            row.addView(b);
+        }
+        paintChoices(btns, key, def);
+        return row;
+    }
+
+    private void paintChoices(Button[] btns, String key, int def) {
+        int cur = prefs.get(key, def);
+        for (int i = 0; i < btns.length; i++) {
+            btns[i].setBackgroundColor(i == cur
+                    ? Color.rgb(30, 140, 80) : Color.rgb(44, 46, 56));
+            btns[i].setTextColor(Color.WHITE);
+        }
+    }
+
+    private LinearLayout slider(String label, String key, int min, int max, int def, String unit) {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        TextView t = text("", 14, false);
+        box.addView(t);
+        SeekBar sb = new SeekBar(this);
+        sb.setMax(max - min);
+        sb.setProgress(prefs.get(key, def) - min);
+        t.setText(label + ": " + prefs.get(key, def) + unit);
+        sb.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
+            @Override public void onProgressChanged(SeekBar s, int prog, boolean fromUser) {
+                int v = prog + min;
+                t.setText(label + ": " + v + unit);
+                prefs.put(key, v);
+                notifyService();
+            }
+            @Override public void onStartTrackingTouch(SeekBar s) { }
+            @Override public void onStopTrackingTouch(SeekBar s) { }
+        });
+        box.addView(sb);
+        return box;
+    }
+
+    private void notifyService() {
+        IslandService s = IslandService.instance;
+        if (s != null) s.refreshLayout();
+    }
+}
