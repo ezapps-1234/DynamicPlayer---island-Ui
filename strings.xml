@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">島をステータスバーの上に表示し、重なった状態でもタップできるようにします。画面の内容は読み取りません。</string>
+</resources>
