@@ -93,7 +93,7 @@ minSdk 26 / targetSdk 34, package `com.ezapps.dp`.
 
 ## Credits
 
-Built with Muse AI — designed and tested by ezsite-1234.
+Built with Muse AI — designed and tested by ezapps-1234.
 
 ## License
 
@@ -167,7 +167,7 @@ Android 8.0（API 26）以上。Motorola razr 60d（Android 16）で開発・動
 
 ## クレジット
 
-Muse AIで作成しました。設計と実機テストはezsite-1234によるものです。
+Muse AIで作成しました。設計と実機テストはezapps-1234によるものです。
 
 ## ライセンス
 
